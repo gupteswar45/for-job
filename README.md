@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/gupteswar45/job-adobe/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/gupteswar45/job-adobe/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/gupteswar45/job-adobe/tree/master/0258-add-digits) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/gupteswar45/job-adobe/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/gupteswar45/job-adobe/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/gupteswar45/job-adobe/tree/master/1927-sum-game) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/gupteswar45/job-adobe/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/gupteswar45/job-adobe/tree/master/0258-add-digits) |
 ## Tree
 |  |
 | ------- |
@@ -160,4 +162,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/gupteswar45/job-adobe/tree/master/0014-longest-common-prefix) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/gupteswar45/job-adobe/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
