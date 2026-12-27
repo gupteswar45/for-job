@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/gupteswar45/job-adobe/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/gupteswar45/job-adobe/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/gupteswar45/job-adobe/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/gupteswar45/job-adobe/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/gupteswar45/job-adobe/tree/master/0258-add-digits) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/gupteswar45/job-adobe/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -167,4 +168,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/gupteswar45/job-adobe/tree/master/0258-add-digits) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/gupteswar45/job-adobe/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/gupteswar45/job-adobe/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
