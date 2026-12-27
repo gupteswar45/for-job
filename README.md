@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/gupteswar45/job-adobe/tree/master/0231-power-of-two) |
+| [1009-complement-of-base-10-integer](https://github.com/gupteswar45/job-adobe/tree/master/1009-complement-of-base-10-integer) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/gupteswar45/job-adobe/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Breadth-First Search
 |  |
